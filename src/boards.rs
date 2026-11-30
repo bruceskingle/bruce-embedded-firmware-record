@@ -71,6 +71,14 @@ pub const BOARD_TYPES: &[BoardType] = &[
         boot: "Hold BOOT, press and release RESET, then release BOOT.",
     },
     BoardType {
+        id: "wave-esp32s3-dualeye-128",
+        name: "Waveshare ESP32-S3-DualEye-LCD-1.28",
+        chip: "esp32s3",
+        url: Some("https://docs.waveshare.com/ESP32-S3-DualEye-LCD-1.28"),
+        looks: "Two 1.28 inch round colour screens without touch, a pair of eyes, on two small boards joined by a cable, with a TF card slot and a speaker connector.",
+        boot: "Hold BOOT, press and release RESET, then release BOOT.",
+    },
+    BoardType {
         id: "seeed-esp32c6-xiao",
         name: "Seeed Studio XIAO ESP32C6",
         chip: "esp32c6",

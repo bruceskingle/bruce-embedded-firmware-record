@@ -1,5 +1,12 @@
 # ChangeLog
 
+# Release 0.3.0
+
+## New
+
+- The Waveshare ESP32-S3-DualEye-LCD-1.28, without touch, `wave-esp32s3-dualeye-128`, in the list of board types, so
+  that firmware can be built and flashed for it.
+
 # Release 0.2.0
 
 ## New
